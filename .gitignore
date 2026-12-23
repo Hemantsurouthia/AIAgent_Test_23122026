@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Environment and local secrets
+.env
+.env.*
+
+# Local MCP workspace contents
+workspace/*
+!workspace/README.md
+
+# Temporary state
+workspace/.cache/
+*.log
